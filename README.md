@@ -30,3 +30,19 @@ Welcome to the official training repository for the **Cloud & DevOps + AI (124-H
 1. **Follow Sequentially:** Start with `Documentation/01-linux-and-cloud-fundamentals/` and progress module by module.
 2. **Clone Locally:** Run `git clone https://github.com` to keep a local copy of all lab guides and starter files.
 3. **Complete Hands-On Labs:** Every session ends with a practical AWS/Linux lab and knowledge-check questions.
+
+---
+
+## Module 1: Linux Administration & Cloud Foundations (Days 1–7)
+
+Click any **Slide Deck (PDF)** to view the slides, or click any **Lab Guide (`.md`)** to read and copy the commands.
+
+| Day | Topic | Slide Deck (PDF) | Lab Guide (`.md`) |
+| :--- | :--- | :--- | :--- |
+| **Reference** | Linux Command Line Cheat Sheet | [LinuxCommandLineCheatSheet_1.pdf](./Documentation/01-linux-and-cloud-fundamentals/slides/LinuxCommandLineCheatSheet_1.pdf) | — |
+| **Day 1** | Cloud Concepts & Launching AWS EC2 | [Module1_Day1_Cloud_Fundamentals.pdf](./Documentation/01-linux-and-cloud-fundamentals/slides/Module1_Day1_Cloud_Fundamentals.pdf) | [day1-cloud-and-ec2.md](./Documentation/01-linux-and-cloud-fundamentals/day1-cloud-and-ec2.md) |
+| **Day 2** | Linux Architecture & Filesystem Navigation | [Module1_Day2_Linux_Navigation.pdf](./Documentation/01-linux-and-cloud-fundamentals/slides/Module1_Day2_Linux_Navigation.pdf) | [day2-linux-filesystem-cmds.md](./Documentation/01-linux-and-cloud-fundamentals/day2-linux-filesystem-cmds.md) |
+| **Days 3 & 6** | Files, Search, Links, Regex & Shell Scripting | [Module1_Days1_3_6_Consolidated_Master.pdf](./Documentation/01-linux-and-cloud-fundamentals/slides/Module1_Days1_3_6_Consolidated_Master.pdf) | [day3-and-6-files-regex-scripting.md](./Documentation/01-linux-and-cloud-fundamentals/day3-and-6-files-regex-scripting.md) |
+| **Day 4** | Users, Groups, `sudo` & File Permissions | [Module1_Day4_Users_Permissions.pdf](./Documentation/01-linux-and-cloud-fundamentals/slides/Module1_Day4_Users_Permissions.pdf) | [day4-users-permissions.md](./Documentation/01-linux-and-cloud-fundamentals/day4-users-permissions.md) |
+| **Day 5** | Extended Home Practice Lab (Nginx, Disk, SSH) | [Module1_Day5_Home_Practice_Lab.pdf](./Documentation/01-linux-and-cloud-fundamentals/slides/Module1_Day5_Home_Practice_Lab.pdf) | [day5-home-practice-lab.md](./Documentation/01-linux-and-cloud-fundamentals/day5-home-practice-lab.md) |
+| **Day 7** | Services (`systemctl`), Logs, SSH Keys & Capstone | [Module1_Day7_Services_Logs_SSH.pdf](./Documentation/01-linux-and-cloud-fundamentals/slides/Module1_Day7_Services_Logs_SSH.pdf) | [day7-services-logs-ssh.md](./Documentation/01-linux-and-cloud-fundamentals/day7-services-logs-ssh.md) |
